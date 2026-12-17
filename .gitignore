@@ -35,3 +35,6 @@ mlflow.db
 
 # --- Jetons / secrets ---
 token.txt
+
+# --- Modele exporte (regenerable avec exporter_modele.py) ---
+model/
