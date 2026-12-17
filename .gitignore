@@ -29,3 +29,9 @@ mlruns/
 .idea/
 .DS_Store
 Thumbs.db
+
+# --- MLflow : base des runs et du Registry (reste sur la machine) ---
+mlflow.db
+
+# --- Jetons / secrets ---
+token.txt
