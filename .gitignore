@@ -15,6 +15,8 @@ __pycache__/
 
 # --- Données (régénérées par generate_data.py) ---
 *.csv
+# exception : le pipeline CI entraine le modele avec ce fichier (TP6)
+!churn_data.csv
 
 # --- Modèles / artefacts ML ---
 *.pkl
@@ -38,3 +40,6 @@ token.txt
 
 # --- Modele exporte (regenerable avec exporter_modele.py) ---
 model/
+
+# --- Rapport de tests (genere par pytest) ---
+rapport.xml
